@@ -20,10 +20,12 @@ cellpose-finetune-env/
 .vscode
 
 
-# Data / cache (Scanpy)
+# Data / cache 
 data/**
+!data/
+!data/**/
 !data/**/patch_index_*.npz
-!data/**/patch_index_*.npz
+
 .cache/
 *.h5ad
 
