@@ -1,0 +1,8 @@
+numpy
+matplotlib
+tifffile
+imageio
+torch
+torchvision
+tqdm
+ipykernel
