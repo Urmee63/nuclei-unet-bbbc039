@@ -21,7 +21,6 @@ cellpose-finetune-env/
 
 
 # Data / cache (Scanpy)
-data/
 data/**
 !data/**/patch_index_*.npz
 !data/**/patch_index_*.npz
